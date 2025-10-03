@@ -1,0 +1,112 @@
+body{
+    background-color: hsl(225, 100%, 94%);
+    font-family: "Red Hat Display", sans-serif;
+    background-image: url(images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.graphic img{
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+}
+
+.white-card{
+    background-color: hsl(0, 0%, 100%);
+    border-radius: 20px;
+    margin: auto;
+    width: 475px;
+    height: 750px;
+    overflow: hidden;
+
+    position: absolute;
+    top: 0; /*if we're to put a value like 10, the box would move 10 (idk the units) downward, to make space at the top*/
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0px 15px 20px 5px hsl(227, 90%, 89%) /*horizontal, vertical, blur, spread*/
+    /* padding: 40px; */
+    /* align-content: center; */
+}
+
+.order-details{
+    padding: 40px 50px;
+    align-content: center;
+}
+
+.header{
+    font-weight: 900;
+    font-size: 30px;
+    color: hsl(223, 47%, 23%);
+    padding-bottom: 15px;
+}
+
+.desc{
+    font-weight: 700;
+    font-size: 18px;
+    color: hsl(224, 23%, 55%);
+    padding-bottom: 20px;
+    line-height: 1.6;
+}
+
+.plan-container{
+    border-radius: 10px;
+    background-color: hsl(225, 100%, 98%);
+    /* width: 90%; */
+    align-items:center;
+    justify-content: space-between;
+    display: flex;
+    padding: 25px;
+}
+
+/* .music-icon img{
+    max-width: none;
+    max-height: none;
+    object-fit: contain;
+} */
+
+.elements-start{
+    justify-content: start;
+    display: flex;
+    gap: 20px;
+}
+
+.elements-end{
+    justify-content: end;
+    display: flex;
+}
+
+.plan-details{
+    text-align: left;
+    /* line-height: 1.5; */
+}
+
+.plan-name{
+    font-weight: 900;
+    font-size: 16px;
+    color: hsl(223, 47%, 23%);
+    padding-bottom: 5px;
+}
+
+.pricing{
+    font-weight: 700;
+    font-size: 16px;
+    color: hsl(224, 23%, 55%);
+}
+
+.change{
+    font-weight: 700;
+    font-size: 16px;
+    color: hsl(245, 75%, 52%);
+    text-decoration: underline;
+}
+
+.change:hover{
+    color: hsl(245, 70%, 62%);
+    cursor: pointer;
+    text-decoration: none;
+}
