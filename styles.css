@@ -17,11 +17,11 @@ body{
     border-radius: 20px;
     margin: auto;
     width: 475px;
-    height: 750px;
+    height: 80%;
     overflow: hidden;
 
     position: absolute;
-    top: 0; /*if we're to put a value like 10, the box would move 10 (idk the units) downward, to make space at the top*/
+    top: 0; 
     bottom: 0;
     left: 0;
     right: 0;
@@ -29,8 +29,6 @@ body{
     justify-content: center;
     text-align: center;
     box-shadow: 0px 15px 20px 5px hsl(227, 90%, 89%) /*horizontal, vertical, blur, spread*/
-    /* padding: 40px; */
-    /* align-content: center; */
 }
 
 .order-details{
@@ -47,7 +45,7 @@ body{
 
 .desc{
     font-weight: 700;
-    font-size: 18px;
+    font-size: 17px;
     color: hsl(224, 23%, 55%);
     padding-bottom: 20px;
     line-height: 1.6;
@@ -56,18 +54,12 @@ body{
 .plan-container{
     border-radius: 10px;
     background-color: hsl(225, 100%, 98%);
-    /* width: 90%; */
     align-items:center;
     justify-content: space-between;
     display: flex;
     padding: 25px;
+    margin-bottom: 35px;
 }
-
-/* .music-icon img{
-    max-width: none;
-    max-height: none;
-    object-fit: contain;
-} */
 
 .elements-start{
     justify-content: start;
@@ -82,7 +74,7 @@ body{
 
 .plan-details{
     text-align: left;
-    /* line-height: 1.5; */
+    flex-direction: column;
 }
 
 .plan-name{
@@ -106,7 +98,37 @@ body{
 }
 
 .change:hover{
-    color: hsl(245, 70%, 62%);
+    color: hsla(245, 75%, 52%, 0.75);
     cursor: pointer;
     text-decoration: none;
+}
+
+.payment-btn{
+    background-color: hsl(245, 75%, 52%);
+    color: hsl(225, 100%, 98%); 
+    width: 100%;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 700;
+    font-family: "Red Hat Display", sans-serif;
+    border: none;
+    box-shadow: 0px 15px 20px hsl(227, 90%, 89%);
+    margin-bottom: 30px;
+}
+
+.payment-btn:hover{
+    background-color: hsla(245, 75%, 52%, 0.75);
+    cursor: pointer;
+}
+
+.cancel-btn{
+    color:hsl(224, 23%, 55%);
+    font-weight: 800;
+    font-size: 16px;
+}
+
+.cancel-btn:hover{
+    color: hsl(223, 47%, 23%);
+    cursor: pointer;
 }
